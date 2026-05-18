@@ -1,4 +1,3 @@
-# Airwars-geo-image-editor-1.4
 # Airwars Evidence Editor
 
 A web-based image annotation tool for creating and editing evidence files with rectangles, polygons, labels, and exact location markers.
